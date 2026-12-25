@@ -4,7 +4,7 @@
 
 在遊戲內搜尋角色、物品、樓層、事件、任務與配方的唯讀百科。
 
-[下載最新版](https://github.com/TWXAXA/the-real-backrooms-codex/releases/latest)
+[下載最新版](https://github.com/Hulin-Backrooms-Mods/the-real-backrooms-codex/releases/latest)
 
 ## 功能
 
@@ -63,7 +63,7 @@
 ## 安裝
 
 1. 安裝與遊戲相容的 BepInEx 5 Mono，啟動一次後關閉遊戲。
-2. 從 [Releases](https://github.com/TWXAXA/the-real-backrooms-codex/releases) 下載 TheRealBackroomsCodex-1.4.1.zip。
+2. 從 [Releases](https://github.com/Hulin-Backrooms-Mods/the-real-backrooms-codex/releases) 下載 TheRealBackroomsCodex-1.4.1.zip。
 3. 解壓縮至遊戲根目錄，合併 BepInEx/plugins。移除同模組的舊版 DLL 後再啟動。
 
 ## 注意事項
