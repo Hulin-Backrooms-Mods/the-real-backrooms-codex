@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Linq;
 using BepInEx;
@@ -8,7 +8,7 @@ using UnityEngine.UI;
 
 namespace HulinCodex
 {
-    [BepInPlugin("local.hulin.codex", HulinDeveloperCodex.ModName, "1.4.1")]
+    [BepInPlugin("local.hulin.codex", HulinDeveloperCodex.ModName, "1.4.2")]
     public sealed class HulinDeveloperCodex : BaseUnityPlugin
     {
         internal const string ModName = "The Real Backrooms Codex";
